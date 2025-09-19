@@ -1000,5 +1000,26 @@
         biometricAuthBtn.disabled = true;
         biometricAuthBtn.classList.add('opacity-50');
     </script>
+    <!-- Admin Login Modal -->
+<div id="admin-login-modal" class="fixed inset-0 flex items-center justify-center z-50 backdrop-blur-md hidden">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl p-8 max-w-md w-full mx-4 glassmorphism relative">
+        <h2 class="text-2xl font-bold text-center mb-4 text-gray-800 dark:text-white">Admin Login</h2>
+        <form id="admin-login-form" class="space-y-4">
+            <div>
+                <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Username</label>
+                <input type="text" id="admin-username" class="w-full p-2 rounded border border-gray-300 dark:bg-gray-700 dark:border-gray-600 dark:text-white" required>
+            </div>
+            <div>
+                <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Password</label>
+                <input type="password" id="admin-password" class="w-full p-2 rounded border border-gray-300 dark:bg-gray-700 dark:border-gray-600 dark:text-white" required>
+            </div>
+            <div class="flex justify-end space-x-2">
+                <button type="button" id="close-admin-login" class="px-4 py-2 rounded bg-gray-200 dark:bg-gray-600 text-gray-700 dark:text-gray-200">Cancel</button>
+                <button type="submit" class="px-4 py-2 rounded bg-indigo-600 text-white hover:bg-indigo-700">Login</button>
+            </div>
+        </form>
+        <div id="admin-login-error" class="text-red-500 text-sm mt-2 hidden text-center"></div>
+    </div>
+</div>
 </body>
 </html>
